@@ -2,9 +2,8 @@
 
 # video-speed-controller
 
-[⭐ Star this Repo ⭐](https://github.com/chirag127/userscripts)
-
-**Video Speed Controller**
+**Video Speed Controller**. Part of the
+[chirag127/userscripts](https://github.com/chirag127/userscripts) collection.
 
 ## Install
 
